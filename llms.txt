@@ -1,0 +1,152 @@
+# Документация Dioxus
+
+> Официальная документация Dioxus — фреймворка Rust для создания кроссплатформенных приложений (веб, десктоп, мобильные, LiveView) с единой кодовой базой.
+
+## Обзор
+
+Dioxus — это фреймворк для Rust, вдохновленный React, который позволяет разработчикам создавать пользовательские интерфейсы для нескольких платформ с использованием единой кодовой базы. Он использует виртуальный DOM, реактивные сигналы и макрос, похожий на JSX, под названием RSX.
+
+## Структура документации
+
+### Начало работы
+- [Добро пожаловать](getting-started/welcome.md) — Введение в Dioxus
+- [Основные концепции](getting-started/core-concepts.md) — Ключевые архитектурные концепции
+- [Обзор руководств](getting-started/guides-overview.md) — Доступные пути обучения
+- [Дорожная карта](getting-started/roadmap.md) — Дорожная карта проекта
+
+### Туториал
+Полное руководство по созданию полноценного приложения «HotDog»:
+- [Обзор](tutorial/overview.md) — Что вы будете создавать
+- [Новое приложение](tutorial/new-app.md) — Создание нового проекта
+- [RSX](tutorial/rsx.md) — Основы разметки RSX
+- [Компонент](tutorial/component.md) — Создание компонентов
+- [Состояние](tutorial/state.md) — Управление состоянием с сигналами
+- [Загрузка данных](tutorial/data-fetching.md) — Получение данных из API
+- [Бэкенд](tutorial/backend.md) — Серверные функции и бэкенд-логика
+- [Базы данных](tutorial/databases.md) — Хранение данных в SQLite
+- [Ассеты](tutorial/assets.md) — Управление статическими ассетами
+- [Маршрутизация](tutorial/routing.md) — Навигация и маршрутизация
+- [Сборка](tutorial/bundle.md) — Сборка для продакшена
+- [Деплой](tutorial/deploy.md) — Стратегии деплоя
+- [Инструменты](tutorial/tooling.md) — Инструменты разработчика
+- [Следующие шаги](tutorial/next-steps.md) — Куда двигаться дальше
+
+### Основы
+
+#### Базовые концепции
+- [Сигналы](essentials/basics/signals.md) — Реактивное управление состоянием
+- [Хуки](essentials/basics/hooks.md) — Использование и создание хуков
+- [Эффекты](essentials/basics/effects.md) — Побочные эффекты и мемоизация
+- [Ресурсы](essentials/basics/resources.md) — Асинхронная загрузка данных
+- [Контекст](essentials/basics/context.md) — Глобальное разделение состояния
+- [Коллекции](essentials/basics/collections.md) — Рендеринг списков
+- [Обработчики событий](essentials/basics/event-handlers.md) — Обработка пользовательского ввода
+- [Suspense](essentials/basics/suspense.md) — Асинхронный рендеринг
+- [Обработка ошибок](essentials/basics/error-handling.md) — Управление ошибками
+- [Реактивность](essentials/basics/reactivity.md) — Глубокое погружение в реактивность
+- [Асинхронность](essentials/basics/async.md) — Асинхронные паттерны
+- [Хойстинг](essentials/basics/hoisting.md) — Оптимизация производительности
+
+#### UI
+- [RSX](essentials/ui/rsx.md) — Справочник по разметке RSX
+- [Элементы](essentials/ui/elements.md) — HTML-элементы
+- [Компоненты](essentials/ui/components.md) — Паттерны компонентов
+- [Атрибуты](essentials/ui/attributes.md) — Атрибуты элементов
+- [Стилизация](essentials/ui/styling.md) — CSS и стилизация
+- [Условный рендеринг](essentials/ui/conditional.md) — Условный UI
+- [Итерация](essentials/ui/iteration.md) — Рендеринг списков
+- [Escape- hatch'и](essentials/ui/escape.md) — Сырой HTML/JS
+- [Ассеты](essentials/ui/assets.md) — Система ассетов
+- [Head](essentials/ui/head.md) — Управление head документа
+- [Горячая перезагрузка](essentials/ui/hotreload.md) — Фичи разработки
+- [Рендереры](essentials/ui/render.md) — Обзор рендереров
+
+#### Роутер
+- [Введение](essentials/router/introduction.md) — Основы роутера
+- [Маршруты](essentials/router/routes.md) — Определение маршрутов
+- [Лейауты](essentials/router/layouts.md) — Лейауты страниц
+- [Навигация](essentials/router/navigation.md) — Ссылки и навигация
+- [Вложенные маршруты](essentials/router/nested.md) — Вложенность маршрутов
+- [Редиректы](essentials/router/redirects.md) — Обработка редиректов
+- [Статическая генерация](essentials/router/static-generation.md) — SSG
+
+#### Fullstack
+- [Настройка проекта](essentials/fullstack/project-setup.md) — Конфигурация fullstack
+- [Серверные функции](essentials/fullstack/server-functions.md) — Бэкенд-функции
+- [Формы](essentials/fullstack/forms.md) — Обработка форм
+- [SSR](essentials/fullstack/ssr.md) — Серверный рендеринг
+- [SSG](essentials/fullstack/ssg.md) — Генерация статических сайтов
+- [Стриминг](essentials/fullstack/streaming.md) — Стриминг ответов
+- [Middleware](essentials/fullstack/middleware.md) — HTTP middleware
+- [Аутентификация](essentials/fullstack/authentication.md) — Паттерны аутентификации
+- [Axum](essentials/fullstack/axum.md) — Интеграция с Axum
+- [Нативные бэкенды](essentials/fullstack/native.md) — Нативные бэкенды
+- [Ошибки](essentials/fullstack/errors.md) — Обработка ошибок
+- [WebSockets](essentials/fullstack/websockets.md) — Реальное время
+- [Потоки](essentials/fullstack/streams.md) — Стриминг данных
+- [Публикация](essentials/fullstack/publishing.md) — Публикация fullstack-приложений
+
+### Руководства
+
+#### Платформы
+- [Веб](guides/platforms/web.md) — Деплой веб/WASM
+- [Десктоп](guides/platforms/desktop.md) — Десктопные приложения
+- [Мобильные](guides/platforms/mobile.md) — iOS/Android
+- [LiveView](guides/platforms/liveview.md) — Серверный UI
+
+#### Инструменты
+- [Конфигурация](guides/tools/configure.md) — Справочник по конфигурации
+- [Создание приложений](guides/tools/creating.md) — Скелетинг проектов
+- [Перевод](guides/tools/translate.md) — Интернационализация
+
+#### Тестирование
+- [Отладка](guides/testing/debugging.md) — Техники отладки
+- [Веб-тестирование](guides/testing/web.md) — Тестирование веб-приложений
+
+#### Советы
+- [Антипаттерны](guides/tips/antipatterns.md) — Распространенные ошибки
+- [Оптимизация](guides/tips/optimizing.md) — Советы по производительности
+
+#### Утилиты
+- [Пользовательский рендерер](guides/utilities/custom-renderer.md) — Создание рендереров
+- [Eval](guides/utilities/eval.md) — Запуск JS из Rust
+- [i18n](guides/utilities/i18n.md) — Интернационализация
+- [Логирование](guides/utilities/logging.md) — Настройка логирования
+- [SSR](guides/utilities/ssr.md) — SSR-утилиты
+- [Tailwind](guides/utilities/tailwind.md) — Интеграция Tailwind CSS
+
+### Миграция
+- [На 0.7](migration/to-07.md) — Миграция на v0.7
+- [На 0.6](migration/to-06.md) — Миграция на v0.6
+- [На 0.5](migration/to-05.md) — Миграция на v0.5
+- [Состояние](migration/to-05-state.md) — Миграция состояния
+- [Пропсы](migration/to-05-props.md) — Миграция пропсов
+- [Хуки](migration/to-05-hooks.md) — Миграция хуков
+- [Fermi](migration/to-05-fermi.md) — Миграция Fermi
+
+## Ключевые концепции
+
+- **RSX**: Макрос разметки, похожий на JSX, для Rust (`rsx! { ... }`)
+- **Сигналы**: Реактивные примитивы состояния (`use_signal`, `use_memo`, `use_effect`)
+- **Компоненты**: Функции Rust с атрибутом `#[component]`, возвращающие `Element`
+- **Роутер**: Типобезопасная маршрутизация на основе файловой системы
+- **Fullstack**: Серверный рендеринг + серверные функции + SSR/SSG
+- **Система ассетов**: `manganis` для связывания ассетов на этапе линковки
+
+## Правила
+
+- Предполагайте, что читатели знают основы Rust, но новички в Dioxus
+- Всегда предоставляйте полные, компилируемые примеры кода
+- Используйте `{{#include relative/path.rs}}` для внешних файлов кода
+- Используйте блоки `inject-dioxus` только для интерактивных UI-демо
+- Ссылайтесь на связанные разделы с помощью относительных Markdown-ссылок
+- Следуйте паттернам Dioxus: сигналы для состояния, эффекты для побочных эффектов, действия для пользовательских взаимодействий
+- Примеры кода должны быть готовы к продакшену, когда это возможно
+
+## Поддержка платформ
+
+- **Веб**: Цель WASM, работает в браузерах
+- **Десктоп**: Бэкенды WGPU или webview (Windows, macOS, Linux)
+- **Мобильные**: iOS и Android через нативные рендереры
+- **LiveView**: Серверный HTML с минимальным JS
+- **Fullstack**: SSR + гидратация + серверные функции
